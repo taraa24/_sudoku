@@ -1,0 +1,14 @@
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\bin\Debug\net10.0\Sudoku3.exe
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\bin\Debug\net10.0\Sudoku3.deps.json
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\bin\Debug\net10.0\Sudoku3.runtimeconfig.json
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\bin\Debug\net10.0\Sudoku3.dll
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\bin\Debug\net10.0\Sudoku3.pdb
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.AssemblyInfoInputs.cache
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.AssemblyInfo.cs
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.csproj.CoreCompileInputs.cache
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.dll
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\refint\Sudoku3.dll
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.pdb
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\Sudoku3.genruntimeconfig.cache
+C:\Users\TaraTafra\Desktop\programi\Sudoku3\obj\Debug\net10.0\ref\Sudoku3.dll
