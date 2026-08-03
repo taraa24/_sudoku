@@ -87,5 +87,27 @@ public class SudokuInicijalizacija
         return result;
     }
 
+    public void Print(Dictionary<string, string> result)
+    {
+        int counter = 0;
+        foreach(var kockica in result)
+        {
+            if(counter%9 == 0)
+            {
+                Console.WriteLine();
+
+                if(counter % 27 == 0)
+                {
+                    Console.WriteLine();
+                }
+            } 
+            Console.Write(kockica.Value + " ");
+            if(counter%9 == 2 || counter %9 == 5)
+            {
+                Console.Write("  ");
+            }
+            counter++;
+        }
+    }
 
 }
